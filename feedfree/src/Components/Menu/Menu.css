@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+    font-family: "poppins", sans-serif;
+}
+.container{
+    height: 100vh;
+    width: 20vw;
+    background-color: rgb(128,0,128);
+    position: absolute;
+    top: 0;
+    transform: translate(0rem);
+    transition-duration: .5s;
+}
+.non-container{
+    height: 100vh;
+    width: 20vw;
+    background-color: rgb(128,0,128);
+    position: absolute;
+    top: 0;
+    transform: translate(-20rem);
+    transition-duration: .5s;
+}
+.profile{
+    height: 135px;
+    width: 140px;
+    position: absolute;
+    top: 120px;
+    left: 70px;
+}
+.username{
+    background-color: red;
+    position: absolute;
+    top: 140px;
+    left: 120px;
+    font-size: 30px;
+    border-radius: 50%;
+    padding: 10px 20px;
+}
+.menu{
+    list-style-type: none;
+    padding: 10px;
+    margin-top: 80%;
+
+}
+.menu li {
+    padding: 25px 20px;
+    color: white;
+    font-size: 1.2rem;
+    border-bottom: 1px white solid;
+    cursor: pointer;
+    
+}
+.icon{
+    height: 25px;
+    width: 25px;
+    color: white;
+    padding-right: 20px;
+}
+.logout-section{
+    background-color: white;
+    font-size: 1.2rem;
+    padding: 20px;
+    padding-left: 55%;
+    margin-top: 52%;
+    cursor: pointer;
+}
+.logout-icon{
+    color: black;
+    font-size: 1.2rem;
+}
+.link{
+    text-decoration: none;
+}
+@media (min-width:320px) and (max-width:480px){
+    .container{
+        height: 100vh;
+        width: 100vw;
+        background-color: rgb(128,0,128);
+        position: absolute;
+        top: 0;
+        transform: translate(0rem);
+        transition-duration: .5s;
+    }
+    .non-container{
+        height: 100vh;
+        width: 100vw;
+        background-color: rgb(128,0,128);
+        position: absolute;
+        top: 0;
+        transform: translate(-22rem);
+        transition-duration: .5s;
+    }
+    
+    .profile{
+        height: 135px;
+        width: 140px;
+        position: absolute;
+        top: 120px;
+        left: 100px;
+    }
+    .menu{
+        list-style-type: none;
+        padding: 10px;
+        margin-top: 75%;
+    }
+
+    .menu li {
+        padding: 15px 10px;
+        color: white;
+        font-size: 1.0rem;
+        border-bottom: 1px white solid;
+        cursor: pointer;
+    
+    }
+    .logout-section{
+        background-color: white;
+        font-size: 1.2rem;
+        padding: 20px;
+        padding-left: 55%;
+        margin-top: 37%;
+        border-bottom: 1px black solid;
+        cursor: pointer;
+}
+}

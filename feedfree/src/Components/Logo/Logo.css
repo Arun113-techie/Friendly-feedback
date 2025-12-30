@@ -1,0 +1,19 @@
+.logo{
+    position: absolute;
+    top: 10px;
+    left: 5px;
+    scale: 0.8;
+    z-index: 2;
+    cursor: pointer;
+}
+
+@media (min-width:320px) and (max-width:480px){
+    .logo{
+        position: absolute;
+        top: 20px;
+        left: 35px;
+        scale: 0.8;
+        z-index: 2;
+        cursor: pointer;
+    }
+}

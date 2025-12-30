@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #080121;
+    height: 100vh;
+    font-family: "Outfit", sans-serif;
+}
+
+.home-page-content{
+    color: white;
+    margin:20% 0% ;
+    text-align: center;
+    line-height: 20px;
+}
+.home-page-content .main{
+    font-size: 3.5rem;
+
+}
+.main span{
+    color:rgb(128,0,128)
+}
+.description{
+    font-size: 20px;
+}
+.button-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.btn{
+    color: white;
+    font-size: 20px;
+    padding: 10px 20px;
+    background-color: rgb(128,0,128);
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+@media (min-width:320px) and (max-width:480px){
+    .logo{
+        position: absolute;
+        top: 20px;
+        left: 35px;
+        scale: 0.8;
+        z-index: 2;
+        cursor: pointer;
+    }
+    .home-page-content{
+        color: white;
+        margin:50% 0% ;
+        text-align: center;
+        line-height: 50px;
+    }
+    .description{
+        font-size: 20px;
+        line-height: 20px;
+    }
+    .button-container{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-direction: column;
+        padding: 0px 20px;
+    }
+}

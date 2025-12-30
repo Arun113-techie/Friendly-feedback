@@ -1,0 +1,70 @@
+.response-page{
+    height: 100vh;
+    color: wheat;
+    
+}
+.response-page-content{
+    margin-top: 7rem;
+    width: 100vw;
+
+}
+.response-heading{
+    color: white;
+    text-align: center;
+    font-size:2.5rem ;
+}
+.question-list{
+    display: flex;
+    gap: 20px;
+    margin-left: 10%;
+    flex-wrap: wrap;
+}
+.question-card{
+    background-color: rgb(128,0,128);
+    color: white;
+    height:250px;
+    width: 400px;
+    padding: 30px 10px;
+    border-radius: 20px;
+}
+.question-card p {
+    font-size: 1.5rem;
+}
+.btn{
+    background-color: white;
+    color: black;
+    padding: 10px;
+    
+}
+.btn-set{
+    display: flex;
+    gap: 10px;
+}
+.link{
+    text-decoration: none;
+}
+@media (min-width:320px) and (max-width:480px){
+    .question-list{
+        display: flex;
+        gap: 20px;
+        margin-left: 10%;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .question-card{
+        background-color: rgb(128,0,128);
+        color: white;
+        height:300px;
+        width: 250px;
+        padding: 10px 10px;
+        border-radius: 20px;
+    }
+    .question-card p {
+        font-size: 20px;
+    }
+    .btn-set{
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}

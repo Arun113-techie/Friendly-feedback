@@ -1,0 +1,90 @@
+.login-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.login-container{
+    height: fit-content;
+    width: 25%;
+    background-color: rgb(128,0,128);
+    padding: 10px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 20px;
+    
+}
+.heading{
+    text-align: center;
+}
+.input-section{
+    display: flex;
+    flex-direction: column;
+}
+.input-section label{
+    font-size: 20px;
+}
+.input-section input{
+    outline: none;
+    padding: 7px 0px;
+}
+.user-button{
+    width:100%;
+    padding: 7px 0px;
+    background-color: #080121;
+    border: 1px white solid;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+    font-size: 1.1rem;
+}
+.question span{
+    color: white;
+    cursor: pointer;
+}
+.back-icon{
+    position: absolute;
+    top: 30px;
+    left: 50px;
+    border: 1px white solid;
+    border-radius: 50%;
+    padding: 10px;
+}
+.link{
+    text-decoration: none;
+    color: white;
+}
+@media (min-width:320px) and (max-width:480px){
+    .login-container{
+        height: 420px;
+        width: 300px;
+        background-color: rgb(128,0,128);
+        padding: 10px 15px;
+        margin: 0px 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        border-radius: 20px;
+        scale: 0.95;
+    
+    }
+    .input-section label{
+        font-size: 18px;
+    }
+    .input-section input{
+        outline: none;
+        padding: 5px 0px;
+    }
+    .question {
+        font-size: 15px;
+    }
+    .back-icon{
+    position: absolute;
+    top: 30px;
+    left: 20px;
+    border: 1px white solid;
+    border-radius: 50%;
+    padding: 10px;
+    }
+}

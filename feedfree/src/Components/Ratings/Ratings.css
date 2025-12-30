@@ -1,0 +1,71 @@
+.ratings{
+    background-color: white;
+    position: absolute;
+    top: 20%;
+    left: 31%;
+    padding: 20px 30px;
+    width: 500px;
+    height: fit-content;
+    border: 1px black solid;
+}
+.rating-set{
+    color: rgb(128, 0, 128);
+}
+.progress-bar-set{
+    display: flex;
+    gap: 10px;
+}
+.progress-bar{
+    width: 500px;
+    height: 20px;
+    background-color:white;
+    position: relative;
+    border: 1px rgb(0, 0, 0) solid;
+}
+.progress-bar::after{
+    content: "";
+    position: absolute;
+    background-color:rgb(128, 0, 128);
+    z-index: 2;
+    top: 0;
+    width: calc(var(--value)*1%);
+    height: 20px;
+    
+}
+.close-rating{
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+@media (min-width:320px) and (max-width:480px){
+    .ratings{
+        background-color: white;
+        position: absolute;
+        top: 20%;
+        left: 5%;
+        padding: 20px 30px;
+        width: 250px;
+        height: fit-content;
+        border: 1px black solid;
+    }
+    .progress-bar{
+        width: 200px;
+        height: 20px;
+        background-color:white;
+        position: relative;
+        border: 1px rgb(0, 0, 0) solid;
+    }
+    .progress-bar::after{
+        content: "";
+        position: absolute;
+        background-color:rgb(128, 0, 128);
+        z-index: 2;
+        top: 0;
+        width: calc(var(--value)*1%);
+        height: 20px;
+    
+    }
+}
